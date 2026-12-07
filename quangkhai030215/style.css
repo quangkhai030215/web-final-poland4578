@@ -1,0 +1,25 @@
+
+/* style.css : 이 플러스원 페이지만의 디자인 */
+
+/* 결과 칸 */
+.result {
+  padding: 16px;
+  border: 1px dashed var(--line);
+  border-radius: 10px;
+  background: var(--surface);
+  min-height: 80px;
+}
+
+/* 제목 */
+main h1 {
+  margin-bottom: 20px;
+}
+
+/* 모바일 화면 */
+@media (max-width: 360px) {
+  .result {
+    box-sizing: border-box;
+    width: 100%;
+    overflow-wrap: break-word;
+  }
+}
